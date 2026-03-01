@@ -1,0 +1,5 @@
+{
+  "name": "DarknetGuard",
+  "description": "An enterprise-grade network security dashboard for detecting darknet traffic, malicious anomalies, and C2 activities using ML-driven analytics and Gemini AI.",
+  "requestFramePermissions": []
+}
